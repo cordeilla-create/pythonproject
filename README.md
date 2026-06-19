@@ -21,7 +21,7 @@ calculate the average salary.
 Use Python 3:
 
 ```bash
-python employee_management.py
+python3 employee_management.py
 ```
 
 You will see a menu:
@@ -109,7 +109,7 @@ This function searches the list and returns the employee with the matching ID.
 Tests help you check that your functions still work after you edit the code.
 
 ```bash
-python -m unittest
+python3 -m unittest
 ```
 
 ## Practice challenges
